@@ -1,6 +1,6 @@
 {
   "version": "2.9.0",
-  "url": "https://github.com/rclips-updates/rclips-releases/releases/download/v2.9.0/Rclips-Setup.exe",
+  "url": "https://github.com/rclips-updates/rclips-releases/releases/download/v2.9.0/Rclips-Update.exe",
   "notes": "Fixes\n- Fixed: a failed or cancelled Auto Cut or file-type change no longer uses up your free one for the day.\n- Fixed: the Pro window could open behind another window, or scrolled down past its message.\n- Fixed: the daily episode message showed the wrong number.\n- Fixed: Esc in the Pro window also closed the window under it.\n- Safer license activation.",
   "notes_i18n": {
     "en": "Fixes\n- Fixed: a failed or cancelled Auto Cut or file-type change no longer uses up your free one for the day.\n- Fixed: the Pro window could open behind another window, or scrolled down past its message.\n- Fixed: the daily episode message showed the wrong number.\n- Fixed: Esc in the Pro window also closed the window under it.\n- Safer license activation.",
